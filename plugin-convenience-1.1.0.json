@@ -1,0 +1,80 @@
+{
+  "featureIDs": [
+    "convenience.settings",
+    "keyboard.layout",
+    "flow.dock-pin",
+    "flow.lid-power"
+  ],
+  "hostAPI": 1,
+  "id": "convenience",
+  "kind": "host-feature-pack",
+  "permissions": [
+    "accessibility"
+  ],
+  "schemaVersion": 1,
+  "settings": {
+    "fields": [
+      {
+        "default": false,
+        "key": "keep-awake",
+        "kind": "bool",
+        "label": "덮개 잠자기 방지"
+      },
+      {
+        "default": false,
+        "key": "on-battery",
+        "kind": "bool",
+        "label": "배터리 사용 중에도 유지"
+      },
+      {
+        "default": false,
+        "key": "lock",
+        "kind": "bool",
+        "label": "덮개 즉시 잠금"
+      },
+      {
+        "default": false,
+        "key": "korean",
+        "kind": "bool",
+        "label": "한국어 입력 시 덮개 잠자기"
+      }
+    ],
+    "schemaVersion": 1
+  },
+  "version": "1.1.0",
+  "groups": [
+    {
+      "title": "입력",
+      "pages": [
+        "한영 전환",
+        "키 매핑",
+        "키보드·텍스트"
+      ]
+    },
+    {
+      "title": "화면",
+      "pages": [
+        "데스크톱·Dock",
+        "Dock 기본 앱 구성",
+        "Dock 화면 고정",
+        "검정 배경화면"
+      ]
+    },
+    {
+      "title": "앱·마우스",
+      "pages": [
+        "입력 편의",
+        "앱 단축키",
+        "스크린샷 저장 폴더"
+      ]
+    },
+    {
+      "title": "전원·환경",
+      "pages": [
+        "덮개·전원 관리",
+        "순차 설정",
+        "앱 상태·안내"
+      ]
+    }
+  ]
+}
